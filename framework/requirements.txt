@@ -1,11 +1,11 @@
 # Requirements for the core module
-requests==2.32.3
+requests==2.32.4
 
 # Requirements for the net_orc module
 docker==7.1.0
 ipaddress==1.0.23
 netifaces==0.11.0
-scapy==2.5.0
+scapy==2.7.0rc1
 
 # Requirments for the test_orc module
 weasyprint==61.2
